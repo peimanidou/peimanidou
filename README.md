@@ -1,16 +1,31 @@
-## Hi there 👋
+Hi there, I am Ioanna Peimanidou
 
-<!--
-**peimanidou/peimanidou** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**About Me:**
 
-Here are some ideas to get you started:
+I am a graduate of the *Department of Mathematics at the Aristotle University of Thessaloniki (AUTh)*, with an interest in pursuing a postgraduate degree in Applied Mathematics and Mathematical Oncology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Research Interests:**
+
+Applied Mathematics — Mathematical modeling 
+
+Mathematical Oncology — Tumor growth models, treatment optimization
+
+Data Analysis — Statistical methods and data-driven insights
+
+**Skills & Tools**
+
+Programming: *Python (NumPy, Pandas, Matplotlib, SciPy)*
+
+Data Analysis & Visualization
+
+Mathematics
+
+Differential Equations
+
+Statistical Modeling
+
+**Education:**
+
+B.Sc. Mathematics — Aristotle University of Thessaloniki (AUTh)
+Aspiring: M.Sc. in Applied Mathematics / Mathematical Oncology
+
