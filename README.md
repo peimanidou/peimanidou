@@ -18,8 +18,6 @@ Programming: *Python (NumPy, Pandas, Matplotlib, SciPy)*
 
 Data Analysis & Visualization
 
-Mathematics
-
 Differential Equations
 
 Statistical Modeling
