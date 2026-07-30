@@ -4,7 +4,7 @@ Hi there, I am Ioanna Peimanidou
 
 I am a student of the *Department of Mathematics at the Aristotle University of Thessaloniki (AUTh)*, with an interest in pursuing a postgraduate degree in Applied Mathematics and Mathematical Oncology.
 
-**Research Interests:**
+**Interests:**
 
 Applied Mathematics — Mathematical modeling 
 
