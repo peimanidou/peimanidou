@@ -25,5 +25,5 @@ Statistical Modeling
 **Education:**
 
 B.Sc. Mathematics — Aristotle University of Thessaloniki (AUTh)
-Aspiring: M.Sc. in Applied Mathematics / Mathematical Oncology
+
 
