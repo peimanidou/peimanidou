@@ -2,7 +2,7 @@ Hi there, I am Ioanna Peimanidou
 
 **About Me:**
 
-I am a graduate of the *Department of Mathematics at the Aristotle University of Thessaloniki (AUTh)*, with an interest in Applied Mathematics and Mathematical Oncology.
+I hold a BSc in Mathematics from the Aristotle University of Thessaloniki and am currently pursuing an MSc in Human Genetics at the University of Thessaly
 
 **Interests:**
 
@@ -25,5 +25,6 @@ Statistical Modeling
 **Education:**
 
 B.Sc. Mathematics — Aristotle University of Thessaloniki (AUTh)
+M.Sc. Human Genetics - University of Thessaly (UTh)
 
 
