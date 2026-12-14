@@ -25,6 +25,7 @@ Statistical Modeling
 **Education:**
 
 B.Sc. Mathematics — Aristotle University of Thessaloniki (AUTh)
+
 M.Sc. Human Genetics - University of Thessaly (UTh)
 
 
